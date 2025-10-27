@@ -47,7 +47,7 @@ public class Main {
     }
 
     private static void exibirMenuPrincipal() {
-        System.out.println("\n=== CALCULADORA SIMPLES (OO Refatorada) ===");
+        System.out.println("\n=== CALCULADORA SIMPLES ===");
         System.out.println("1 - Calcular");
         System.out.println("2 - Ver histórico");
         System.out.println("3 - Limpar histórico");
